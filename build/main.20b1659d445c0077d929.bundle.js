@@ -1,0 +1,1 @@
+(()=>{"use strict";console.log("Asror","ism familiya sharif")})();
